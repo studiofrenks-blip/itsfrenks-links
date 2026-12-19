@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Itsfrenks Links</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, personal brand link page
+   IDEA a creator's backstage pass: one big ticket on top, smaller passes below
+   PICTURE the casino "ticket" button, large, with its +18 stub
+   COLOUR deep night #0d0b14, ink white, lime #d4ff3a lead, violet #7b5cff support
+   TYPE Archivo 900 display + Archivo text
+   LAYOUT single phone column centred, max 460px, same on laptop */
+:root{color-scheme:dark;--bg:#0d0b14;--ink:#f6f4fb;--soft:#a9a3bd;--lime:#d4ff3a;--vio:#7b5cff;--card:#18152a;--edge:#2a2542}
+*{box-sizing:border-box;min-width:0}
+body{background:radial-gradient(120% 60% at 50% -10%,#2b1f5c 0%,var(--bg) 60%);background-color:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;min-height:100%;overflow-x:clip}
+.wrap{max-width:460px;margin:0 auto;padding-block:48px 40px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.head{text-align:center;margin-bottom:28px}
+.av{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(135deg,var(--vio),var(--lime));display:grid;place-items:center;font-weight:900;font-size:38px;color:#0d0b14;box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--vio)}
+h1{font-size:34px;line-height:1.05;letter-spacing:-.02em;font-weight:900;margin:0}
+.bio{color:var(--soft);margin:6px 0 0;font-size:15px}
+.ticket{display:grid;grid-template-columns:1fr auto;text-decoration:none;color:#0d0b14;background:var(--lime);border-radius:22px;overflow:hidden;margin-bottom:10px;box-shadow:0 6px 0 #8fae12,0 14px 30px rgba(212,255,58,.25);transition:transform .1s,box-shadow .1s;animation:latido 2.4s ease-in-out infinite}
+.ticket:active{transform:translateY(5px);box-shadow:0 1px 0 #8fae12}
+.cta{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:#0d0b14;color:var(--lime);font-weight:900;font-size:17px;border-radius:99px;padding:11px 20px}
+.cta b{font-size:20px}
+@keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.t-main{padding:22px 20px}
+.t-tag{display:inline-block;font-size:13px;font-weight:700;background:#0d0b14;color:var(--lime);border-radius:99px;padding:3px 10px;margin-bottom:10px}
+.t-name{font-size:28px;line-height:1.05;letter-spacing:-.02em;font-weight:900;margin:0}
+.t-sub{font-size:15px;font-weight:500;margin-top:4px}
+.t-stub{border-left:3px dashed rgba(13,11,20,.35);display:grid;place-items:center;padding:0 18px;font-weight:900;font-size:22px}
+.legal{font-size:13px;color:var(--soft);text-align:center;margin:0 0 26px}
+.pass{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:18px;padding:16px 18px;margin-bottom:12px;transition:border-color .15s}
+.pass:hover{border-color:var(--vio)}
+.ic{width:44px;height:44px;border-radius:12px;background:var(--vio);display:grid;place-items:center;font-weight:900;font-size:18px;flex:none}
+.p-name{font-weight:700;font-size:17px}
+.p-sub{color:var(--soft);font-size:14px}
+.arr{margin-left:auto;color:var(--soft);font-size:20px}
+.foot{text-align:center;color:var(--soft);font-size:13px;margin-top:30px}
+.note{text-align:center;font-size:13px;color:var(--soft);margin-top:8px;opacity:.7}
+@media(prefers-reduced-motion:reduce){.ticket,.pass{transition:none;animation:none}}
+.offer{background:var(--card);border:1px solid var(--edge);border-radius:24px;padding:22px 18px 18px;text-align:center;margin-bottom:10px}
+.o-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--lime);border:1px solid rgba(212,255,58,.4);border-radius:99px;padding:3px 10px;margin-bottom:10px}
+.o-title{font-size:26px;font-weight:900;letter-spacing:-.02em;line-height:1.1;margin:0}
+.o-sub{color:var(--soft);font-size:15px;margin:6px 0 18px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:64px;text-decoration:none;background:var(--lime);color:#0d0b14;font-weight:900;font-size:21px;letter-spacing:-.01em;border-radius:16px;border:0;box-shadow:0 6px 0 #7f9c0e,0 14px 28px rgba(212,255,58,.28);transition:transform .08s,box-shadow .08s;animation:latido 2.4s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 #7f9c0e,0 4px 10px rgba(212,255,58,.2);animation:none}
+.btn .arr2{font-size:24px;transition:transform .2s}
+.btn:hover .arr2{transform:translateX(4px)}
+.o-18{display:inline-block;margin-top:12px;font-size:12px;font-weight:700;color:var(--soft);border:1px solid var(--edge);border-radius:6px;padding:1px 6px}
+@media(prefers-reduced-motion:reduce){.btn{animation:none;transition:none}}
+</style>
+
+<div class="wrap">
+  <div class="head">
+    <div class="av">F</div>
+    <h1>Itsfrenks</h1>
+    <p class="bio">Viajes, humor y lo que me gusta</p>
+  </div>
+
+  <section class="offer">
+    <span class="o-tag">Socio oficial</span>
+    <p class="o-title">Llévate tu bono de bienvenida</p>
+    <p class="o-sub">Regístrate en un minuto</p>
+    <a class="btn" href="https://7zor.com/c-OZuULpwN" target="_blank" rel="noopener sponsored">Juega ahora <span class="arr2">→</span></a>
+    <span class="o-18">+18</span>
+  </section>
+  <p class="legal">Publicidad · Solo mayores de 18 · Juega con responsabilidad</p>
+
+  <a class="pass" href="https://yourpepsclub.com/r/ITSFRENKS" target="_blank" rel="noopener">
+    <div class="ic" style="background:#2ed3a5">✦</div>
+    <div><div class="p-name">Mi secreto</div><div class="p-sub">Mi club de bienestar</div></div>
+    <span class="arr">›</span>
+  </a>
+  <a class="pass" href="https://www.youragensee.com" target="_blank" rel="noopener">
+    <div class="ic">Y</div>
+    <div><div class="p-name">YourAgenSee</div><div class="p-sub">Mi agencia de talentos</div></div>
+    <span class="arr">›</span>
+  </a>
+  <a class="pass" href="https://www.revolyiu.com" target="_blank" rel="noopener">
+    <div class="ic" style="background:#ff5c8a">R</div>
+    <div><div class="p-name">Revolyiu</div><div class="p-sub">Estudio de diseño y web</div></div>
+    <span class="arr">›</span>
+  </a>
+
+  <p class="foot">itsfrenks.com</p>
+</div>
